@@ -1,0 +1,9 @@
+numpy
+matplotlib
+pillow
+opencv-python
+PyQt6
+gi
+pywin32
+pyautogui
+pynput
